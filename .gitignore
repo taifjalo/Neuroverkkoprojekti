@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+*.npy
+02-Kuvantunnistus/images/
+03-Transformers/supportMaterial/
